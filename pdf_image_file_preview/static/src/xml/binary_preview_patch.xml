@@ -9,4 +9,14 @@
         t-on-click.stop="onPreviewClick"/>
     </xpath>
   </t>
+
+  <t t-inherit="web.ListBinaryField" t-inherit-mode="extension">
+    <xpath expr="//FileUploader" position="after">
+      <button
+        class="btn btn-link btn-sm lh-1 fa fa-eye o_preview_file_button"
+        aria-label="Preview"
+        data-tooltip="Preview"
+        t-on-click.stop="onPreviewClick"/>
+    </xpath>
+  </t>
 </templates>
